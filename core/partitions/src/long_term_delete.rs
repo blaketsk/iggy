@@ -341,7 +341,7 @@ impl LongTermDeletes {
     }
 
     /// Forget what waits and cancel the job in flight.
-    fn clear(&mut self) {
+    pub(crate) fn clear(&mut self) {
         *self = Self {
             jobs: self.jobs,
             ..Self::default()
